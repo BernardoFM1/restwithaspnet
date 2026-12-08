@@ -1,0 +1,6 @@
+@RESTWITHASPNET10_HostAddress = http://localhost:5251
+
+GET {{RESTWITHASPNET10_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

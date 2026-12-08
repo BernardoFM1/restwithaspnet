@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bernardo\\Documents\\ErudioTraining\\RESTWITHASPNET10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA99A55-78C3-8769-733A-793B1F77AD41}|RESTWITHASPNET10.csproj|c:\\users\\bernardo\\documents\\erudiotraining\\restwithaspnet10\\controllers\\mathcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFA99A55-78C3-8769-733A-793B1F77AD41}|RESTWITHASPNET10.csproj|solutionrelative:controllers\\mathcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA99A55-78C3-8769-733A-793B1F77AD41}|RESTWITHASPNET10.csproj|c:\\users\\bernardo\\documents\\erudiotraining\\restwithaspnet10\\model\\greeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFA99A55-78C3-8769-733A-793B1F77AD41}|RESTWITHASPNET10.csproj|solutionrelative:model\\greeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA99A55-78C3-8769-733A-793B1F77AD41}|RESTWITHASPNET10.csproj|c:\\users\\bernardo\\documents\\erudiotraining\\restwithaspnet10\\controllers\\greetingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFA99A55-78C3-8769-733A-793B1F77AD41}|RESTWITHASPNET10.csproj|solutionrelative:controllers\\greetingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EFA99A55-78C3-8769-733A-793B1F77AD41}|RESTWITHASPNET10.csproj|c:\\users\\bernardo\\documents\\erudiotraining\\restwithaspnet10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EFA99A55-78C3-8769-733A-793B1F77AD41}|RESTWITHASPNET10.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MathController.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\Documents\\ErudioTraining\\RESTWITHASPNET10\\Controllers\\MathController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MathController.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\Documents\\ErudioTraining\\RESTWITHASPNET10\\Controllers\\MathController.cs",
+              "RelativeToolTip": "Controllers\\MathController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T01:41:03.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\Documents\\ErudioTraining\\RESTWITHASPNET10\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\Documents\\ErudioTraining\\RESTWITHASPNET10\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T00:57:07.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GreetingController.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\Documents\\ErudioTraining\\RESTWITHASPNET10\\Controllers\\GreetingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GreetingController.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\Documents\\ErudioTraining\\RESTWITHASPNET10\\Controllers\\GreetingController.cs",
+              "RelativeToolTip": "Controllers\\GreetingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:58:01.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Greeting.cs",
+              "DocumentMoniker": "C:\\Users\\Bernardo\\Documents\\ErudioTraining\\RESTWITHASPNET10\\Model\\Greeting.cs",
+              "RelativeDocumentMoniker": "Model\\Greeting.cs",
+              "ToolTip": "C:\\Users\\Bernardo\\Documents\\ErudioTraining\\RESTWITHASPNET10\\Model\\Greeting.cs",
+              "RelativeToolTip": "Model\\Greeting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:56:57.903Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
